@@ -4,7 +4,7 @@
 {
 	"variables": [],
 	"info": {
-		"name": "Pilotapp",
+		"name": "YourWebshop.com",
 		"_postman_id": "6b940a31-113d-109f-f36a-75c1604ef7d4",
 		"description": "",
 		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json"
